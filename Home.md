@@ -30,9 +30,13 @@
 
 ## Open the container
 
-`docker ps -a`
+`docker ps -a`    This will give you all the containers you have created. Choose the one you need to open.
 
 `docker exec -it [container_name] /bin/bash`
+
+## GUI support inside docker
+If you want use GUI, you can try `xhost local:root` before running `docker exec -it [container_name] /bin/bash`. It's not secure, but still a temp workaround.
+
 
 ## If you need to use sudo, just enter docker as root
 `docker exec -u root -it [container_name] /bin/bash`
